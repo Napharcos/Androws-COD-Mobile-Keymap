@@ -2000,19 +2000,19 @@ const val KEYMAP_CONTENT_2220_1794 = """
               Description="Pick up item"
               EnableSwitch="PacketLeft|ClickPickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.584375" Point_Y="0.480556"
+              Point_X="0.584375" Point_Y="0.530556"
           />
           <SwitchOperation
               Description="Pick up item"
               EnableSwitch="PickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.698885" Point_Y="0.427313"
+              Point_X="0.698885" Point_Y="0.477313"
           />
           <SwitchOperation
               Description="Loot drop"
               EnableSwitch="PacketLeft"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX|ReturnSetUp"
-              Point_X="0.689591" Point_Y="0.518722"
+              Point_X="0.689591" Point_Y="0.568722"
           />
           <SwitchOperation
               Description="Armor"
@@ -2076,14 +2076,14 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Aim"
               EnableSwitch="SetUp"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|BreastPatting|ReturnSetUp|SkillX|Email"
-              Point_X="0.880729" Point_Y="0.510667"
+              Point_X="0.878536" Point_Y="0.621693"
               HideTips="1"
           />
           <SwitchOperation
               Description="Clear markers"
               EnableSwitch=""
               DisableSwitch="SetUp"
-              Point_X="0.963281" Point_Y="0.933333"
+              Point_X="0.963281" Point_Y="0.873333"
               HideTips="0"
           />
         </KeyMapping>
@@ -2117,19 +2117,19 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Backpack"
               EnableSwitch="Backpage"
               DisableSwitch="InSetUp|ReturnSetUp|CDX"
-              Point_X="0.291406" Point_Y="0.858333"
+              Point_X="0.291406" Point_Y="0.878333"
           />
           <SwitchOperation
               Description="Backpack 2"
               EnableSwitch="Backpage2"
               DisableSwitch="InSetUp|ReturnSetUp|CDX"
-              Point_X="0.291406" Point_Y="0.858333"
+              Point_X="0.291406" Point_Y="0.878333"
           />
           <SwitchOperation
               Description="Backpack 3"
               EnableSwitch="Backpage3"
               DisableSwitch="InSetUp|ReturnSetUp|CDX"
-              Point_X="0.291406" Point_Y="0.858333"
+              Point_X="0.291406" Point_Y="0.878333"
           />
         </KeyMapping>
 
@@ -2194,17 +2194,17 @@ const val KEYMAP_CONTENT_2220_1795 = """
           <SwitchOperation
               Description="Close item pickup (Opened backpack)"
               EnableSwitch="XBtn|PickupDown"
-              Point_X="0.624535" Point_Y="0.297357"
+              Point_X="0.624535" Point_Y="0.347357"
           />
           <SwitchOperation
               Description="Close item pickup"
               EnableSwitch="PickupDown"
-              Point_X="0.738538" Point_Y="0.302863"
+              Point_X="0.738538" Point_Y="0.352863"
           />
           <SwitchOperation
               Description="Close loot box"
               EnableSwitch="PacketLeft"
-              Point_X="0.738538" Point_Y="0.302863"
+              Point_X="0.738538" Point_Y="0.352863"
           />
           <SwitchOperation
               Description="Back"
@@ -2591,7 +2591,7 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Skill"
               EnableSwitch="SetUp"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|GetOutCar|SkillX|ReturnSetUp|WatchTeammates|Email"
-              Point_X="0.943750" Point_Y="0.376389"
+              Point_X="0.943750" Point_Y="0.456389"
           />
         </KeyMapping>
 
@@ -2655,13 +2655,13 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Get out car"
               EnableSwitch="GetOutCar"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp"
-              Point_X="0.943750" Point_Y="0.376389"
+              Point_X="0.943750" Point_Y="0.426389"
           />
           <SwitchOperation
               Description="Get out car"
               EnableSwitch="Brake"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp"
-              Point_X="0.943750" Point_Y="0.376389"
+              Point_X="0.943750" Point_Y="0.426389"
           />
           <SwitchOperation
               Description="Get out car"
@@ -2686,31 +2686,31 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Pickup item"
               EnableSwitch="PickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX|ReturnSetUp"
-              Point_X="0.512392" Point_Y="0.421806"
+              Point_X="0.512392" Point_Y="0.471806"
           />
           <SwitchOperation
               Description="Airdrop pickup"
               EnableSwitch="PacketLeft"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX|ReturnSetUp"
-              Point_X="0.690211" Point_Y="0.431718"
+              Point_X="0.690211" Point_Y="0.481718"
           />
           <SwitchOperation
               Description="Pickup item"
               EnableSwitch="XBtn|ClickPickupDown"
-              Point_X="0.672656" Point_Y="0.304167"
+              Point_X="0.672656" Point_Y="0.354167"
           />
           <SwitchOperation
               Description="Pickup item"
               EnableSwitch="ClickPickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|ReturnSetUp"
-              Point_X="0.745625" Point_Y="0.277778"
+              Point_X="0.745625" Point_Y="0.327778"
               TexturePosition="ClickPickupDown"
           />
           <SwitchOperation
               Description="Open box"
               EnableSwitch="ClickPacket"
               DisableSwitch="MapOpenFlag|InSetUp|ReturnSetUp"
-              Point_X="0.664714" Point_Y="0.299479"
+              Point_X="0.664714" Point_Y="0.349479"
           />
           <SwitchOperation
               Description="Execution"
@@ -2727,7 +2727,7 @@ const val KEYMAP_CONTENT_2220_1795 = """
           <SwitchOperation
               Description="Parachute solo"
               EnableSwitch="Parachute1"
-              Point_X="0.230469" Point_Y="0.450000"
+              Point_X="0.230469" Point_Y="0.500000"
               TexturePosition="Parachute1"
           />
           <SwitchOperation
@@ -2746,7 +2746,7 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Get in car"
               EnableSwitch="GetIntoCar"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp"
-              Point_X="0.684375" Point_Y="0.559722"
+              Point_X="0.684375" Point_Y="0.609722"
               TexturePosition="GetIntoCar"
           />
           <SwitchOperation
@@ -2868,19 +2868,19 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Loot crates"
               EnableSwitch="PacketLeft|ClickPickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.388021" Point_Y="0.579630"
+              Point_X="0.388021" Point_Y="0.629630"
           />
           <SwitchOperation
               Description="Pickup item"
               EnableSwitch="PickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.513011" Point_Y="0.553965"
+              Point_X="0.513011" Point_Y="0.603965"
           />
           <SwitchOperation
               Description="Loot airdrop"
               EnableSwitch="PacketLeft"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX|ReturnSetUp"
-              Point_X="0.690211" Point_Y="0.653524"
+              Point_X="0.690211" Point_Y="0.703524"
           />
           <SwitchOperation
               Description="Lift (Construct site)"
@@ -3332,7 +3332,7 @@ const val KEYMAP_CONTENT_2220_1795 = """
 
         <KeyMappingEx
             ItemName="${'$'}altName"
-            Point_X="0.752656" Point_Y="0.354167"
+            Point_X="0.752656" Point_Y="0.404167"
             Description="Free view"
             Remark="" PreviewId="11504566"
             MiniVisiable="false"
@@ -3348,7 +3348,7 @@ const val KEYMAP_CONTENT_2220_1795 = """
             HeightRatio="0.000000"
             Type="KeyMove"
             Offset="0.990000"
-            Click_X="0.752656" Click_Y="0.354167"
+            Click_X="0.752656" Click_Y="0.404167"
             Click_Offset="0.450000"
             AsciiCode="${'$'}altCode"
             Cancel_X="-0.911133" Cancel_Y="-0.277778"
@@ -4039,19 +4039,19 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Pick up item"
               EnableSwitch="PacketLeft|ClickPickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.584375" Point_Y="0.480556"
+              Point_X="0.584375" Point_Y="0.530556"
           />
           <SwitchOperation
               Description="Pick up item"
               EnableSwitch="PickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.698885" Point_Y="0.427313"
+              Point_X="0.698885" Point_Y="0.477313"
           />
           <SwitchOperation
               Description="Loot drop"
               EnableSwitch="PacketLeft"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX|ReturnSetUp"
-              Point_X="0.689591" Point_Y="0.518722"
+              Point_X="0.689591" Point_Y="0.568722"
           />
           <SwitchOperation
               Description="Armor"

@@ -31,7 +31,8 @@ object ConsoleManager {
             "AndrowsVm.exe",
             "AndrowsAiDocSeeker.exe",
             "XiaobaoService.exe",
-            "XiaoBaoAssistant.exe"
+            "XiaoBaoAssistant.exe",
+            "AndrowsSvr.exe"
         )
 
         for (proc in processList) {

@@ -44,7 +44,7 @@ val KEYMAP_13_28 = """
 // MP - 16:10
 var KEYMAP_13_1795 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.13.1795311862400', '${KEYMAP_CONTENT_13_1795.trimIndent()}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.13.1795311862400', '${KEYMAP_CONTENT_13_1795.trimIndent()}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
@@ -64,7 +64,7 @@ fun reinitMP(keys: List<KeyData>) {
 
     KEYMAP_13_1795 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.13.1795311862400', '${KEYMAP_CONTENT_13_1795.trimIndent().replaceKeys(MP, keys)}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.13.1795311862400', '${KEYMAP_CONTENT_13_1795.trimIndent().replaceKeys(MP, keys)}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 }
@@ -93,7 +93,7 @@ var KEYMAP_2220_1794 = """
 // BR - 16:10
 var KEYMAP_2220_1795 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.2220.1795311842652', '${KEYMAP_CONTENT_2220_1795.trimIndent()}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2220.1795311842652', '${KEYMAP_CONTENT_2220_1795.trimIndent()}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
@@ -106,7 +106,7 @@ fun reinitBR(keys: List<KeyData>) {
 
     KEYMAP_2220_1795 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.2220.1795311842652', '${KEYMAP_CONTENT_2220_1795.trimIndent().replaceKeys(BR, keys)}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2220.1795311842652', '${KEYMAP_CONTENT_2220_1795.trimIndent().replaceKeys(BR, keys)}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 }
@@ -118,37 +118,37 @@ val KEYMAP_2221 = """
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
-// BR - Default
+// DMZ - Default
 val KEYMAP_2221_3610 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
     VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.2221.3610', '${KEYMAP_CONTENT_2221_3610.trimIndent()}', '222', NULL, NULL, NULL) 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
-// BR - 16:9
+// DMZ - 16:9
 var KEYMAP_2221_1794 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
     VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2221.1794492819158', '${KEYMAP_CONTENT_2221_1794.trimIndent()}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
-// BR - 16:10
+// DMZ - 16:10
 var KEYMAP_2221_1795 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.2221.1795311871905', '${KEYMAP_CONTENT_2221_1795.trimIndent()}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2221.1795311871905', '${KEYMAP_CONTENT_2221_1795.trimIndent()}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
 fun reinitDMZ(keys: List<KeyData>) {
     KEYMAP_2221_1794 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2221.1794492819158', '${KEYMAP_CONTENT_2220_1794.trimIndent().replaceKeys(DMZ, keys)}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2221.1794492819158', '${KEYMAP_CONTENT_2221_1794.trimIndent().replaceKeys(DMZ, keys)}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 
     KEYMAP_2221_1795 = """
     INSERT INTO key_map_configs_cache_official (key, value0, value1, value2, value3, value4)
-    VALUES ('offcial_keymap_data2.com.activision.callofduty.shooter.2221.1795311871905', '${KEYMAP_CONTENT_2220_1795.trimIndent().replaceKeys(DMZ, keys)}', '', '', '', '') 
+    VALUES ('keymap_data.unlogin.com.activision.callofduty.shooter.2221.1795311871905', '${KEYMAP_CONTENT_2221_1795.trimIndent().replaceKeys(DMZ, keys)}', '', '', '', '') 
     ON CONFLICT(key) DO UPDATE SET value0 = excluded.value0;
 """.trimIndent()
 }

@@ -1302,7 +1302,7 @@ const val KEYMAP_CONTENT_2221_1795 = """
               Description="Clear marks"
               EnableSwitch="MapOpenFlag1|SetUp"
               DisableSwitch="ReturnSetUp"
-              Point_X="0.663281" Point_Y="0.919444"
+              Point_X="0.663281" Point_Y="0.869444"
           />
           <SwitchOperation
               Description="Up with drone"
@@ -1593,7 +1593,7 @@ const val KEYMAP_CONTENT_2221_1795 = """
               Description="Skill"
               EnableSwitch="SetUp"
               DisableSwitch="Open1|GetOutCar|MapOpenFlag1|InSetUp|ReturInSetUp|Email|ReturnSetUp"
-              Point_X="0.955805" Point_Y="0.359155"
+              Point_X="0.955805" Point_Y="0.409155"
           />
         </KeyMapping>
 
@@ -1820,12 +1820,12 @@ const val KEYMAP_CONTENT_2221_1795 = """
               Description="Open map"
               EnableSwitch="SetUp"
               DisableSwitch="Open1|DriveMode1|DriveMode1Press|Email|ReturnSetUp"
-              Point_X="0.965699" Point_Y="0.076291"
+              Point_X="0.965699" Point_Y="0.126291"
           />
           <SwitchOperation
               Description="Close map"
               EnableSwitch="MapOpenFlag1|SetUp"
-              Point_X="0.965699" Point_Y="0.076291"
+              Point_X="0.965699" Point_Y="0.126291"
           />
         </KeyMapping>
 
@@ -2134,7 +2134,7 @@ const val KEYMAP_CONTENT_2221_1795 = """
         </KeyMapping>
 
         <KeyMappingEx ItemName="${'$'}xName"
-            Point_X="0.867969" Point_Y="0.318056"
+            Point_X="0.887969" Point_Y="0.288056"
             Description="Mark"
             Remark="" PreviewId="11504589"
             MiniVisiable="false"
@@ -2149,7 +2149,7 @@ const val KEYMAP_CONTENT_2221_1795 = """
             HeightRatio="0.000000"
             Type="KeyMove"
             Offset="0.490000"
-            Click_X="0.867969" Click_Y="0.318056"
+            Click_X="0.887969" Click_Y="0.288056"
             Click_Offset="0.450000"
             AsciiCode="${'$'}xCode"
             Cancel_X="-0.911133" Cancel_Y="-0.277778"

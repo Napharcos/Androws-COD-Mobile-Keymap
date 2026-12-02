@@ -1321,14 +1321,14 @@ const val KEYMAP_CONTENT_13_1795 = """
               Description="Aim"
               EnableSwitch="Sniper"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|BreastPatting|ReturnSetUp|SkillX"
-              Point_X="0.874219" Point_Y="0.541667"
+              Point_X="0.878536" Point_Y="0.621693"
               HideTips="1"
           />
           <SwitchOperation
               Description="Cancel Aim"
               EnableSwitch="Sniper2"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|BreastPatting|ReturnSetUp|SkillX"
-              Point_X="0.874219" Point_Y="0.541667"
+              Point_X="0.878536" Point_Y="0.621693"
               HideTips="1"
           />
           <SwitchOperation
@@ -1735,7 +1735,7 @@ const val KEYMAP_CONTENT_13_1795 = """
               Description="Chopper Gunner"
               EnableSwitch="Jamming"
               DisableSwitch="InSetUp|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp"
-              Point_X="0.731111" Point_Y="0.504938"
+              Point_X="0.731111" Point_Y="0.554938"
           />
           <SwitchOperation
               Description="Defuse bomb"
@@ -1748,7 +1748,7 @@ const val KEYMAP_CONTENT_13_1795 = """
               Description="Operator skill"
               EnableSwitch="SetUp"
               DisableSwitch="Induction|InSetUp|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|ReturnSetUp|Knife2|MissileVolley|WatchTeammates|Cartoon|Email"
-              Point_X="0.942187" Point_Y="0.347222"
+              Point_X="0.942187" Point_Y="0.417222"
           />
         </KeyMapping>
 
@@ -1960,7 +1960,7 @@ const val KEYMAP_CONTENT_13_1795 = """
               Description="Operator skill 2"
               EnableSwitch="SetUp"
               DisableSwitch="InSetUp|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|ReturnSetUp|Knife2|SwitchMode6|SwitchMode4|WatchTeammates|Cartoon|Email"
-              Point_X="0.942187" Point_Y="0.467222"
+              Point_X="0.942187" Point_Y="0.517222"
           />
         </KeyMapping>
 
@@ -2263,14 +2263,14 @@ const val KEYMAP_CONTENT_13_1795 = """
               Description="Fire Bow"
               EnableSwitch="Bow"
               DisableSwitch="InSetUp|BreastPatting|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|WatchTeammates|SelectFireMode"
-              Point_X="0.854689" Point_Y="0.745833"
+              Point_X="0.854688" Point_Y="0.745833"
               HideTips="1"
           />
           <SwitchOperation
               Description="Fire"
               EnableSwitch="Jump1"
               DisableSwitch="InSetUp|BreastPatting|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|WatchTeammates|Cartoon|Email"
-              Point_X="0.854689" Point_Y="0.745834"
+              Point_X="0.854688" Point_Y="0.745833"
               HideTips="1"
           />
           <SwitchOperation
@@ -2291,7 +2291,7 @@ const val KEYMAP_CONTENT_13_1795 = """
               Description="Fire"
               EnableSwitch="SteeringWheel"
               DisableSwitch="InSetUp|BreastPatting|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|WatchTeammates|SelectFireMode|Cartoon"
-              Point_X="0.854689" Point_Y="0.745833"
+              Point_X="0.854688" Point_Y="0.745833"
               HideTips="1"
           />
         </KeyMappingEx>

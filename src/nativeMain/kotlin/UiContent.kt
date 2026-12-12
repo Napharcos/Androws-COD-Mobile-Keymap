@@ -11,7 +11,7 @@ var mainWidth = 535
 var mainHeight = 400
 const val separatorHeight = 1
 const val titleHeight = 35
-const val textHeight = 20
+const val textHeight = 24
 const val buttonHeight = 25
 const val buttonWidth = 80
 const val radioButtonHeight = 20
@@ -21,6 +21,7 @@ const val margin = 10
 lateinit var hwndMain: HWND
 var reg: HKEY? = null
 var instance: HMODULE? = null
+var icon: CPointer<HICON__>? = null
 
 val container by lazy {
     CreateWindowExW(

@@ -73,16 +73,17 @@ fun wndProc(hwnd: HWND?, msg: UINT, wParam: WPARAM, lParam: LPARAM): LRESULT {
         }
 
         WM_CLOSE.toUInt() -> {
-            val result = MessageBoxW(
+            showExitDialog(
                 hwnd,
-                strings[cancel_text],
-                strings[confirmation],
-                (MB_OKCANCEL or MB_ICONQUESTION).toUInt()
+                ExitDialogTexts(
+                    title = strings[confirmation] ?: "",
+                    message = strings[support_text] ?: "",
+                    cancel = strings[cancel] ?: "",
+                    donate = strings[support] ?: "",
+                    close = strings[close] ?: "",
+                    webError = strings[web_error] ?: ""
+                )
             )
-
-            if (result == IDOK) {
-                DestroyWindow(hwnd)
-            }
             return 0
         }
 
@@ -550,9 +551,9 @@ fun updatePageVisibility() {
                                     ShowWindow(it.hwnd, SW_HIDE)
                                 }
                             } else if (it.id == nKey) {
-                                val show = value.keys.firstOrNull { e -> e.id == separateBuyStation }?.currentValue
+                                val show = value.keys.firstOrNull { e -> e.id == separateBuyStation }?.currentValue ?: false
 
-                                if (show == false) {
+                                if (!show) {
                                     ShowWindow(it.hwndText, SW_HIDE)
                                     ShowWindow(it.hwnd, SW_HIDE)
                                 }
@@ -560,9 +561,9 @@ fun updatePageVisibility() {
                         }
                         4003 -> {
                             if (it.id == nKey) {
-                                val show = value.keys.firstOrNull { e -> e.id == separateBuyStation }?.currentValue
+                                val show = value.keys.firstOrNull { e -> e.id == separateBuyStation }?.currentValue ?: false
 
-                                if (show == false) {
+                                if (!show) {
                                     ShowWindow(it.hwndText, SW_HIDE)
                                     ShowWindow(it.hwnd, SW_HIDE)
                                 }

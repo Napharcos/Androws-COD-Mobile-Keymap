@@ -383,6 +383,12 @@ const val KEYMAP_CONTENT_2220_1794 = """
               Point_X="0.942187" Point_Y="0.507222"
               HideTips="0"
           />
+          <SwitchOperation
+              Description="Revive teammate"
+              EnableSwitch="SetUp"
+              DisableSwitch="GetOutCar|XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
+              Point_X="0.500625" Point_Y="0.685556"
+          />
         </KeyMapping>
 
         <KeyMapping ItemName="$4Name"
@@ -447,9 +453,23 @@ const val KEYMAP_CONTENT_2220_1794 = """
           />
           <SwitchOperation
               Description="Slide jet boost"
-              EnableSwitch="SetUp"
+              EnableSwitch="Jump"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
               Point_X="0.854492" Point_Y="0.918403"
+              HideTips="1"
+          />
+          <SwitchOperation
+              Description="Slide jet boost"
+              EnableSwitch="Squat"
+              DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
+              Point_X="0.854492" Point_Y="0.918403"
+              HideTips="1"
+          />
+          <SwitchOperation
+              Description="Close parachute"
+              EnableSwitch="SetUp"
+              DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
+              Point_X="0.952344" Point_Y="0.705556"
               HideTips="1"
           />
         </KeyMapping>
@@ -790,25 +810,6 @@ const val KEYMAP_CONTENT_2220_1794 = """
               EnableSwitch="SetUp"
               DisableSwitch="GetOutCar|PickupDown|PacketLeft|ClickPickupDown|XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
               Point_X="0.515625" Point_Y="0.755556"
-          />
-        </KeyMapping>
-
-        <KeyMapping ItemName="${'$'}nName"
-            Point_X="0.515625" Point_Y="0.645556"
-            Description="Buy Station"
-            Remark="" PreviewId="11504558"
-            MiniVisiable="false"
-            MiniDisable="false"
-            LocationType="0"
-            ColorType="0"
-            WidthRatio="0.000000"
-            HeightRatio="0.000000"
-            AsciiCode="${'$'}nCode"
-        >
-          <SwitchOperation
-              Description="Buy Station"
-              EnableSwitch="SetUp"
-              DisableSwitch="GetOutCar|MapOpenFlag|InSetUp|SkillX|ReturnSetUp|WatchTeammates|CDX|Email"
           />
         </KeyMapping>
 
@@ -2000,19 +2001,19 @@ const val KEYMAP_CONTENT_2220_1794 = """
               Description="Pick up item"
               EnableSwitch="PacketLeft|ClickPickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.584375" Point_Y="0.530556"
+              Point_X="0.584375" Point_Y="0.480556"
           />
           <SwitchOperation
               Description="Pick up item"
               EnableSwitch="PickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX"
-              Point_X="0.698885" Point_Y="0.477313"
+              Point_X="0.698885" Point_Y="0.427313"
           />
           <SwitchOperation
               Description="Loot drop"
               EnableSwitch="PacketLeft"
               DisableSwitch="MapOpenFlag|InSetUp|SkillX|ReturnSetUp"
-              Point_X="0.689591" Point_Y="0.568722"
+              Point_X="0.689591" Point_Y="0.518722"
           />
           <SwitchOperation
               Description="Armor"
@@ -2422,6 +2423,12 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Point_X="0.942187" Point_Y="0.507222"
               HideTips="0"
           />
+          <SwitchOperation
+              Description="Revive teammate"
+              EnableSwitch="SetUp"
+              DisableSwitch="GetOutCar|XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
+              Point_X="0.500625" Point_Y="0.685556"
+          />
         </KeyMapping>
 
         <KeyMapping ItemName="$4Name"
@@ -2484,11 +2491,25 @@ const val KEYMAP_CONTENT_2220_1795 = """
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp"
               Point_X="0.963281" Point_Y="0.933333"
           />
-          <SwitchOperation
+         <SwitchOperation
               Description="Slide jet boost"
-              EnableSwitch="SetUp"
+              EnableSwitch="Jump"
               DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
               Point_X="0.854492" Point_Y="0.918403"
+              HideTips="1"
+          />
+          <SwitchOperation
+              Description="Slide jet boost"
+              EnableSwitch="Squat"
+              DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
+              Point_X="0.854492" Point_Y="0.918403"
+              HideTips="1"
+          />
+          <SwitchOperation
+              Description="Close parachute"
+              EnableSwitch="SetUp"
+              DisableSwitch="XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
+              Point_X="0.952344" Point_Y="0.705556"
               HideTips="1"
           />
         </KeyMapping>
@@ -2829,25 +2850,6 @@ const val KEYMAP_CONTENT_2220_1795 = """
               EnableSwitch="SetUp"
               DisableSwitch="GetOutCar|PickupDown|PacketLeft|ClickPickupDown|XBtn|MapOpenFlag|InSetUp|ReturnSetUp|Email"
               Point_X="0.515625" Point_Y="0.755556"
-          />
-        </KeyMapping>
-
-        <KeyMapping ItemName="${'$'}nName"
-            Point_X="0.515625" Point_Y="0.645556"
-            Description="Buy Station"
-            Remark="" PreviewId="11504558"
-            MiniVisiable="false"
-            MiniDisable="false"
-            LocationType="0"
-            ColorType="0"
-            WidthRatio="0.000000"
-            HeightRatio="0.000000"
-            AsciiCode="${'$'}nCode"
-        >
-          <SwitchOperation
-              Description="Buy Station"
-              EnableSwitch="SetUp"
-              DisableSwitch="GetOutCar|MapOpenFlag|InSetUp|SkillX|ReturnSetUp|WatchTeammates|CDX|Email"
           />
         </KeyMapping>
 

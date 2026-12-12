@@ -12,13 +12,14 @@ fun main() = memScoped {
         lpszClassName = className.wcstr.ptr
         hCursor = LoadCursorW(null, IDC_ARROW)
         hbrBackground = GetStockObject(WHITE_BRUSH)?.reinterpret()
-        hIcon = LoadImageW(
+        icon = LoadImageW(
             instance,
             MAKEINTRESOURCEW(IDI_APP_ICON),
             IMAGE_ICON.toUInt(),
             0, 0,
             LR_DEFAULTSIZE.toUInt() or LR_SHARED.toUInt()
         )?.reinterpret()
+        hIcon = icon
     }
 
     RegisterClassW(wndClass.ptr)

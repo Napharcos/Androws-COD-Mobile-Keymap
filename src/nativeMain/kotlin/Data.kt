@@ -43,7 +43,7 @@ val mpKeys = mutableListOf(
 val brKeys = mutableListOf(
     KeyData(hip_fire_br, 3000, replaceFire, loadBrKey(replaceFire)?.toBooleanStrictOrNull() ?: true),
     KeyData(separate_armor, 3001, separateArmor, loadBrKey(separateArmor)?.toBooleanStrictOrNull() ?: true),
-    KeyData(separate_buy_station, 3002, separateBuyStation, loadBrKey(separateBuyStation)?.toBooleanStrictOrNull() ?: false),
+//    KeyData(separate_buy_station, 3002, separateBuyStation, loadBrKey(separateBuyStation)?.toBooleanStrictOrNull() ?: false),
     KeyData(tabKey, br_tabkey, loadBrKey(tabKey) ?: "Tab", loadBrKeyCode(tabKey) ?: 9, 3003),
     KeyData(shiftKey, br_shiftkey, loadBrKey(shiftKey) ?: "Shift", loadBrKeyCode(shiftKey) ?: 16, 3004),
     KeyData(escKey, br_esckey, loadBrKey(escKey) ?: "Escape", loadBrKeyCode(escKey) ?: 27, 3005),
@@ -77,7 +77,7 @@ val brKeys = mutableListOf(
     KeyData(f2Key, br_keyf2, loadBrKey(f2Key) ?: "F2", loadBrKeyCode(f2Key) ?: 113, 3035),
     KeyData(f3Key, br_keyf3, loadBrKey(f3Key) ?: "F3", loadBrKeyCode(f3Key) ?: 114, 3036),
     KeyData(key4, br_key4, loadBrKey(key4) ?: "4", loadBrKeyCode(key4) ?: 52, 3037),
-    KeyData(nKey, br_keyn, loadBrKey(nKey) ?: "N", loadBrKeyCode(nKey) ?: 78, 3038)
+//    KeyData(nKey, br_keyn, loadBrKey(nKey) ?: "N", loadBrKeyCode(nKey) ?: 78, 3038)
 )
 
 val dmzKeys = mutableListOf(

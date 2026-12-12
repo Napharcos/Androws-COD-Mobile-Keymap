@@ -975,14 +975,14 @@ const val KEYMAP_CONTENT_13_1794 = """
               Description="Fire Bow"
               EnableSwitch="Bow"
               DisableSwitch="InSetUp|BreastPatting|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|WatchTeammates|SelectFireMode"
-              Point_X="0.854689" Point_Y="0.745833"
+              Point_X="0.854688" Point_Y="0.745833"
               HideTips="1"
           />
           <SwitchOperation
               Description="Fire"
               EnableSwitch="Jump1"
               DisableSwitch="InSetUp|BreastPatting|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|WatchTeammates|Cartoon|Email"
-              Point_X="0.854689" Point_Y="0.745834"
+              Point_X="0.854688" Point_Y="0.745833"
               HideTips="1"
           />
           <SwitchOperation
@@ -1003,7 +1003,7 @@ const val KEYMAP_CONTENT_13_1794 = """
               Description="Fire"
               EnableSwitch="SteeringWheel"
               DisableSwitch="InSetUp|BreastPatting|ReturnSetUp|Knife2|Diamond1|Diamond2|Diamond3|Diamond4|HangUp|WatchTeammates|SelectFireMode|Cartoon"
-              Point_X="0.854689" Point_Y="0.745833"
+              Point_X="0.854688" Point_Y="0.745833"
               HideTips="1"
           />
         </KeyMappingEx>

@@ -112,4 +112,19 @@ object ConsoleManager {
             RegCloseKey(hKey.value)
         }
     }
+
+    @OptIn(ExperimentalForeignApi::class)
+    fun openUrl(url: String): Boolean {
+        val result = ShellExecuteW(
+            hwnd = null,
+            lpOperation = "open",
+            lpFile = url,
+            lpParameters = null,
+            lpDirectory = null,
+            nShowCmd = SW_SHOWNORMAL
+        )
+
+        // ShellExecuteW returns a value > 32 on success
+        return (result?.rawValue?.toLong() ?: 0L) > 32L
+    }
 }

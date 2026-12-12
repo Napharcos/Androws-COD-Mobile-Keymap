@@ -1,4 +1,3 @@
-import hip_fire
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.allocArray
 import kotlinx.cinterop.nativeHeap
@@ -15,6 +14,7 @@ const val skip = "skip"
 const val error = "error"
 const val welcome = "welcome"
 const val cancel = "cancel"
+const val close = "close"
 const val confirmation = "confirmation"
 const val cancel_text = "cancel_text"
 const val text_1_1 = "text_1_1"
@@ -29,6 +29,9 @@ const val separate_armor = "separate_armor"
 const val separate_buy_station = "separate_buy_station"
 const val simple_key = "simple_key"
 const val rotary_key = "rotary_key"
+const val support = "support"
+const val web_error = "web_error"
+const val support_text = "support_text"
 
 val en = mapOf(
     next to "Next",
@@ -52,7 +55,14 @@ val en = mapOf(
     separate_buy_station to "Separate buy station button",
 
     simple_key to "Simple key",
-    rotary_key to "Rotary key"
+    rotary_key to "Rotary key",
+    support to "Support",
+    close to "Close",
+    web_error to "Error: WebView2 cannot be started.",
+    support_text to "If you find the configuration useful, please support my work!\n" +
+            "Each season, I dedicate a significant amount of time to improving and testing the configuration.\n" +
+            "Your support helps keep the configuration up to date.\n" +
+            "Thank you for contributing to its ongoing development!"
 ) + description_en
 
 val hu = mapOf(
@@ -77,7 +87,14 @@ val hu = mapOf(
     separate_buy_station to "Külön buy station gomb",
 
     simple_key to "Egyszerű gomb",
-    rotary_key to "Forgó gomb"
+    rotary_key to "Forgó gomb",
+    support to "Támogatás",
+    close to "Bezárás",
+    web_error to "Hiba: A WebView2 nem indítható.",
+    support_text to "Ha hasznosnak találod a konfigurációt, kérlek, támogasd a munkámat!\n" +
+            "Minden seasonban sok időt fordítok a konfiguráció javítására és tesztelésére.\n" +
+            "A támogatás segít, hogy a konfiguráció továbbra is naprakész legyen.\n" +
+            "Köszönöm, hogy hozzájárulsz a folyamatos fejlesztéshez!"
 ) + description_hu
 
 lateinit var strings: Map<String, String>

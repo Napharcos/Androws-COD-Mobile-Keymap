@@ -26,6 +26,12 @@ kotlin {
                     compilerOpts("-Isrc/nativeInterop/cinterop")
                     includeDirs.allHeaders("src/nativeInterop/cinterop")
                 }
+                val kofi by creating {
+                    definitionFile.set(project.file("src/nativeInterop/cinterop/kofi_webview.def"))
+                    packageName("kofi")
+                    compilerOpts("-Isrc/nativeInterop/cinterop")
+                    includeDirs.allHeaders("src/nativeInterop/cinterop")
+                }
             }
         }
 

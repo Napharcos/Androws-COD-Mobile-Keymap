@@ -1,0 +1,2 @@
+headers = kofi_webview.h
+linkerOpts = src/nativeMain/resources/kofi_webview.o -lole32 -luser32 -lkernel32

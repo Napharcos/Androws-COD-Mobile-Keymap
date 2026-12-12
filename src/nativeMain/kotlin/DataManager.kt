@@ -101,7 +101,7 @@ fun String.replaceKeys(mod: String, keys: List<KeyData>): String {
 
     newText = newText.removeDuplicateButtons(mod)
 
-    if ((mod == BR || mod == DMZ) && keys.firstOrNull { it.id == separateBuyStation }?.currentValue == false)
+    if (mod == DMZ && keys.firstOrNull { it.id == separateBuyStation }?.currentValue == false)
         newText = removeBuyStationButton(newText)
 
     if (mod == BR && keys.firstOrNull { it.id == separateArmor }?.currentValue == false)

@@ -2724,7 +2724,7 @@ const val KEYMAP_CONTENT_2220_1795 = """
               Description="Pickup item"
               EnableSwitch="ClickPickupDown"
               DisableSwitch="MapOpenFlag|InSetUp|ReturnSetUp"
-              Point_X="0.745625" Point_Y="0.327778"
+              Point_X="0.745625" Point_Y="0.347778"
               TexturePosition="ClickPickupDown"
           />
           <SwitchOperation
